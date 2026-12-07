@@ -1,0 +1,21 @@
+# Large model checkpoints, ERA5 inputs, and forecast outputs
+experiments/graphcast_tsc/assets/
+experiments/graphcast_tsc/outputs/
+*.nc
+*.npz
+*.grib
+*.grib2
+*.zarr/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
